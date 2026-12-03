@@ -1,0 +1,116 @@
+/* GALLERY HERO */
+.gallery-hero {
+  min-height: 420px;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(17, 16, 14, 0.82), rgba(17, 16, 14, 0.82)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800')
+    center/cover no-repeat;
+}
+
+.gallery-hero h1 {
+  color: #f5f0e8;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 60px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.gallery-hero h1 span {
+  color: #c5a15a;
+  font-style: italic;
+}
+
+.gallery-hero > p:last-child {
+  color: #bdb5a8;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+/* GALLERY CONTENT */
+.gallery-content {
+  padding: 90px 10%;
+  background: #11100e;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.gallery-heading h2 {
+  color: #f5f0e8;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 45px;
+  font-weight: 500;
+}
+
+.gallery-heading h2 span {
+  color: #c5a15a;
+  font-style: italic;
+}
+
+/* GALLERY GRID */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+  opacity: 0.85;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .gallery-hero {
+    min-height: 350px;
+    padding: 70px 25px;
+  }
+
+  .gallery-hero h1 {
+    font-size: 42px;
+  }
+
+  .gallery-content {
+    padding: 65px 25px;
+  }
+
+  .gallery-heading h2 {
+    font-size: 38px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .gallery-grid img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 450px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 250px;
+  }
+}
